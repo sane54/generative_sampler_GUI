@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.collections.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="285.0" prefWidth="459.0"  xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="generative_sampler.FXMLDocumentController">
+  <children>
+    <Pane layoutX="-5.0" layoutY="0.0" opacity="1.0" prefHeight="285.0" prefWidth="410.0">
+      <children>
+        <Button fx:id="fileChooserButton" layoutX="244.0" layoutY="14.0" mnemonicParsing="false" onAction="#handleFileChooserButtonAction" text="Choose SoundFont File">
+          <font>
+            <Font name="Andalus" size="16.0" fx:id="x1" />
+          </font>
+        </Button>
+        <Label layoutX="19.0" layoutY="6.0" prefWidth="228.0" text="Generative Sampler" underline="true">
+          <font>
+            <Font name="Andalus" size="24.0" />
+          </font>
+        </Label>
+        <ComboBox fx:id="formChooser" editable="false" layoutX="15.0" layoutY="125.0" prefHeight="31.421875" prefWidth="189.0">
+          <items>
+            <FXCollections fx:factory="observableArrayList">
+              <String fx:value=" " />
+              <String fx:value="Scherzo" />
+              <String fx:value="Scherzo2" />
+              <String fx:value="Rondo" />
+              <String fx:value="Sonata" />
+              <String fx:value="Short Sonata" />
+            </FXCollections>
+          </items>
+        </ComboBox>
+        <Label font="$x1" layoutX="15.0" layoutY="100.0" prefWidth="101.0" text="Choose Form" />
+        <Button fx:id="runButton" font="$x1" layoutX="265.0" layoutY="239.0" mnemonicParsing="false" onAction="#handleRunButton" text="RUN" />
+        <TextField fx:id="tempoField" layoutX="389.0" layoutY="128.0" prefWidth="35" text="120" />
+        <TextField fx:id="lengthField" layoutX="389.0" layoutY="159.0" prefWidth="35.0" text="1" />
+        <Label font="$x1" layoutX="332.0" layoutY="127.0" prefWidth="55.0" text="Tempo" />
+
+        <CheckBox fx:id="loopMode" layoutX="15" layoutY="178" /> 
+        <Label font="$x1" layoutX="45.0" layoutY="173.0" prefWidth="165.0" text="Random Loop Mode" />
+        <TextField fx:id="voicesField" layoutX="389.0" layoutY="98.0" prefWidth="35.0" text="1" />
+        <Label font="$x1" layoutX="322.0" layoutY="100.0" prefWidth="165.0" text="# Voices" />                
+        
+        <Label font="$x1" layoutX="282.0" layoutY="155.0" prefWidth="165" text="Phrase Length" />
+      </children>
+    </Pane>
+  </children>
+</AnchorPane>
